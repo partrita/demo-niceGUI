@@ -16,8 +16,10 @@ def input_demo_page():
     ui.label("Input Demo").classes("text-2xl font-bold m-2")  # 제목 추가
 
     # 첫 번째 입력 필드: 숫자를 입력하고 결과를 실시간으로 표시합니다.
-    in1 = ui.input(placeholder="숫자를 입력하세요", type="number").classes(
-        INPUT_CLASSES
+    in1 = (
+        ui.input(placeholder="숫자를 입력하세요")
+        .props("type=number")
+        .classes(INPUT_CLASSES)
     )
 
     # 입력 내용이 표시될 레이블을 정의하고, in1에 연결합니다.

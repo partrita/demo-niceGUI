@@ -21,14 +21,14 @@ def square_input_page():
     # .bind_value()를 사용하여 data 딕셔너리의 'input1_value'와 양방향 바인딩합니다.
     # 입력 필드에 값이 입력될 때마다 data['input1_value']가 업데이트됩니다.
     # on_change 이벤트에서 calculate_result 함수를 호출하여 즉시 계산을 수행합니다.
-    ui.input(type="number", placeholder="첫 번째 숫자를 입력하세요").bind_value(
+    ui.input(placeholder="첫 번째 숫자를 입력하세요").props("type=number").bind_value(
         data, "input1_value"
     ).on("change", lambda: calculate_result(data))
 
     # 두 번째 숫자 입력 필드 생성 (JustPy의 in2와 유사)
     # 마찬가지로 .bind_value()를 사용하여 'input2_value'와 양방향 바인딩합니다.
     # on_change 이벤트에서 calculate_result 함수를 호출합니다.
-    ui.input(type="number", placeholder="두 번째 숫자를 입력하세요").bind_value(
+    ui.input(placeholder="두 번째 숫자를 입력하세요").props("type=number").bind_value(
         data, "input2_value"
     ).on("change", lambda: calculate_result(data))
 

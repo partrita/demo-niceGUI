@@ -9,8 +9,10 @@ p_classes = "m-2 p-2 h-32 text-xl border-2"
 def input_demo_page():
     # 숫자 입력 필드를 생성합니다. (JustPy의 jp.Input(type="number")에 해당)
     # on_input 이벤트 핸들러를 연결하여 입력 값이 변경될 때마다 특정 동작을 수행합니다.
-    number_input = ui.input(type="number", placeholder="여기에 입력하세요").classes(
-        input_classes
+    number_input = (
+        ui.input(placeholder="여기에 입력하세요")
+        .props("type=number")
+        .classes(input_classes)
     )
 
     # 입력된 내용이 표시될 영역을 생성합니다. (JustPy의 jp.Div에 해당)

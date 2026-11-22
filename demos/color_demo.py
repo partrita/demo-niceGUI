@@ -13,9 +13,9 @@ def on_color_change(e):
 
 @ui.page("/")  # 웹 서버의 기본 경로에 페이지를 정의합니다.
 def color_demo_page():
-    # NiceGUI의 ui.input 컴포넌트를 사용하고 type="color"로 설정합니다.
+    # NiceGUI의 ui.color_input 컴포넌트를 사용합니다.
     # on_change 이벤트 핸들러를 연결하여 값이 변경될 때마다 on_color_change 함수를 호출합니다.
-    color_input = ui.input(type="color").on("change", on_color_change)
+    color_input = ui.color_input(on_change=on_color_change)
 
     # NiceGUI의 ui.label을 사용하여 텍스트를 표시할 Div를 만듭니다.
     # 이 label 컴포넌트를 color_input에 연결하여 이벤트 핸들러에서 접근할 수 있도록 합니다.
