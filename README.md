@@ -1,5 +1,7 @@
 # Learn NiceGUI
 
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/downloads/)
+
 [NiceGUI 공식 웹사이트](https://NiceGUI.io/)
 
 
